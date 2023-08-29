@@ -1,1 +1,21 @@
-Welcome to the Tab-Complete-Fix wiki!
+<br>
+<h3 align="center">Tab Complete Fix for iSpigot2</h3>
+<p align="center">A simple fix for <a href="https://github.com/Imanity-Software/ImanitySpigot2-Issues/issues/11">Issue #11.</a></p>
+
+<p align="center">
+    <a href="https://github.com/denniemok/Tab-Complete-Fix/releases">Latest Release</a> •
+    <a href="https://github.com/denniemok/Tab-Complete-Fix/wiki">User Guide</a> •
+    <a href="https://github.com/denniemok/Tab-Complete-Fix/issues">Issue Tracker</a>
+</p>
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Version-1.0.2-green"> <img src="https://img.shields.io/badge/Spigot-1.8+-lightgrey"> <img src="https://img.shields.io/badge/License-MIT-blue"> <img src="https://img.shields.io/badge/Language-Java-yellow">
+</p><br>
+
+<hr>
+
+This simple patch addresses a tab-complete issue on ImanitySpigot2. This fix is especially useful for servers with a staff vanish system. You may refer to [Issue #11](https://github.com/Imanity-Software/ImanitySpigot2-Issues/issues/11) for details of the issue.<br>
+
+<hr>
+
+This project is released under the [MIT License](https://opensource.org/license/mit/).
